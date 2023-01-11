@@ -1,6 +1,7 @@
 Welcome to the ankursatyarthi wiki!
 
-# Titanic Passenger Analysis
+# Titanic Passenger Analysis Julia Documentation
+
 ## EXPLORE THE DATA
 
 **Question. 1 :** How many passengers were in titanic ?          
