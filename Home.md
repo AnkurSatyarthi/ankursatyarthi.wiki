@@ -7,17 +7,17 @@ Welcome to the ankursatyarthi wiki!
 
 **Answer :** There were *1309* passengers of total.
 
-using DataFrames, CSV
+    using DataFrames, CSV
 
-function download_titantic()
+    function download_titantic()
 
-    url = "https://www.openml.org/data/get_csv/16826755/phpMYEkMl"
+        url = "https://www.openml.org/data/get_csv/16826755/phpMYEkMl"
 
-    return DataFrame(CSV.File(download(url); missingstring = "?"))
+        return DataFrame(CSV.File(download(url); missingstring = "?"))
 
-end
+    end
 
-titanic = download_titantic()
+    titanic = download_titantic()
 
 
 **Question. 2 :** How many male passengers were in titanic ?
