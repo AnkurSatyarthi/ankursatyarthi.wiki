@@ -24,10 +24,8 @@ Welcome to the ankursatyarthi wiki!
 
 **Answer :** There were *843* male passengers of total.
 
-    describe(titanic)
-
-    describe(titanic, extrema => :extrema)
-
+    filter(:sex => ==("male"), titanic)
+    
 **Question. 3 :** How many female passengers were in titanic ?
 
 **Answer :** There were *466* female passengers of total.
