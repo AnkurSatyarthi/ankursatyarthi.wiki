@@ -51,10 +51,14 @@ Welcome to the ankursatyarthi wiki!
 
 **Answer :** There were total of *277* passengers.
 
+    titanic[findall(==(2), titanic.pclass), :]
+
+
 **Question. 7 :** How many third class passengers were travelling ?
 
 **Answer :** There were total of *709* passengers.
 
+    titanic[findall(==(3), titanic.pclass), :]
 
 **Question. 8 :** How many passengers didn't gave their age and gender details ?
 
