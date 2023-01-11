@@ -1,5 +1,11 @@
 Welcome to the ankursatyarthi wiki!
-
++ **Project** : *Titanic Passengers Analysis Julia Documentation*
++ **Author** : *Ankur Satyarthi*
++ **Programming Language** : *Julia*
++ **Used Packages** : *DataFrames, CSV*
++ **GitHub** : *Ankur Satyarthi*
++ **GitHub Link** : *https://github.com/AnkurSatyarthi/ankursatyarthi/tree/main/titanic*
++ **LinkedIn** : *https://www.linkedin.com/in/ankurindiaofficial*
 # Titanic Passenger Analysis Julia Documentation
 
 ## EXPLORE THE DATA
