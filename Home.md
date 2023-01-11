@@ -30,28 +30,26 @@ Welcome to the ankursatyarthi wiki!
 
 **Answer :** There were *466* female passengers of total.
 
-    filter(:sex => ==("male"), titanic)
+    filter(:sex => ==("female"), titanic)
 
 
 **Question. 4 :** Who were the first passenger age of 30 in passengers list male or female, and survived or not?
 
 **Answer :** *Male* and he didn't *survived*.
 
-    filter(:sex => ==("female"), titanic)
+    titanic[findfirst(==(30), titanic.age), :]
 
 
 **Question. 5 :** How many first class passengers were travelling ?
 
 **Answer :** There were total of *323* passengers.
 
-    titanic[findfirst(==(30), titanic.age), :]
+    titanic[findall(==(1), titanic.pclass), :]
 
 
 **Question. 6 :** How many second class passengers were travelling ?
 
 **Answer :** There were total of *277* passengers.
-
-    titanic[findall(==(1), titanic.pclass), :]
 
 **Question. 7 :** How many third class passengers were travelling ?
 
