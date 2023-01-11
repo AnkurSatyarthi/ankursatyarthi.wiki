@@ -14,7 +14,6 @@ function download_titantic()
 end
 titanic = download_titantic()
 
-
 **Question. 2 :** How many male passengers were in titanic ?
 
 **Answer :** There were *843* male passengers of total.
