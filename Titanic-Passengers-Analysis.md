@@ -1,7 +1,7 @@
 # Titanic Passenger Analysis
 ## EXPLORE THE DATA
 
-**Question. 1 :** How many passengers were in titanic ?          |
+**Question. 1 :** How many passengers were in titanic ?          
 
 **Answer :** There were *1309* passengers of total.
 
