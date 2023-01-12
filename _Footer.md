@@ -1,4 +1,4 @@
-+ **Project** : *Titanic Passengers Analysis Julia Documentation*
++ **Project** : *Titanic Passengers Analysis Julia Documentations*
 + **Author** : *Ankur Satyarthi*
 + **Programming Language** : *Julia*
 + **Used Packages** : *DataFrames, CSV*
